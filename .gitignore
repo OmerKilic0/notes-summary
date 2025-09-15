@@ -1,0 +1,50 @@
+# ---- Java / Maven ----
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+summary-api/.venv/
+summary-api/__pycache__/
+
+# ---- Docker ----
+docker-compose.override.yml
+.dockerignore
+
+# ---- Node (if any frontend later) ----
+node_modules/
+
+# ---- IDE / Editors ----
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+logs/
+*.pid
+
+# ---- Secrets ----
+.env
+.env.*
+*.env
+application-*.properties
